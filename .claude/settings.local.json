@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(mkdir -p /home/pragati/verify-screenshots)",
+      "Bash(/snap/bin/chromium --headless=new --no-sandbox --disable-gpu --window-size=1440,900 --screenshot=/home/pragati/verify-screenshots/hero.png http://localhost:5174/)",
+      "Bash(echo \"Exit: $?\")",
+      "Read(//home/pragati/**)",
+      "Bash(/snap/bin/chromium --headless=new --no-sandbox --disable-gpu --window-size=1440,900 --run-all-compositor-stages-before-draw --virtual-time-budget=3000 --screenshot=/home/pragati/verify-screenshots/hero2.png http://localhost:5174/)"
+    ]
+  }
+}
